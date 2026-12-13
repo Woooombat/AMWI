@@ -93,21 +93,21 @@ The mod is fully tested for Baldur's Gate 2 EE. It installs fine for the origina
 
 # Banter List
 
-| Banters | 85 Total (+ TOB) |
+| Banters | 89 Total (+ TOB) |
 | ------------- | ------------- |
 | Aerie | 5 |
 | Anomen | 2 (5 if LG, 5 if CN) |
 | Cernd | 5 |
 | Edwin | 6 |
 | Haer'Dalis | 6 + 1 |
-| Jaheira | 7 |
+| Jaheira | 7 + 1 |
 | Jan | 5 |
-| Keldorn | 6 + 1 |
+| Keldorn | 6 + 2 |
 | Korgan | 5 |
 | Mazzy | 4 |
-| Minsc | 7 |
+| Minsc | 7 + 1 |
 | Nalia | 4 |
-| Sarevok | 0 + 1 |
+| Sarevok | 0 + 2 |
 | Valygar | 7 |
 | Viconia | 5 + 1 |
 | Yoshimo | 1 (PC Only) |
